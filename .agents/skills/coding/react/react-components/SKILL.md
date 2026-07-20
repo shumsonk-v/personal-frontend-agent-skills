@@ -12,10 +12,12 @@ Strictly follow this guide when working with TypeScript React component implemen
 ### Component Structure
 
 - Prioritize using `function` for component orchestration, see example below
+- Avoid using `React.FC` style
 - Only use `lambda function` for component wrapped in `memo`
 - Add component `displayName` only where inference breaks: components wrapped in `memo()`, or built via a factory/HOC. Named function/const components already get a usable name from static analysis — don't add `displayName` to those.
 - Prefer extracting logic into a custom hook over splitting a component into separate "presentational" and "container" files. Reach for the presentational/container split only if the user's codebase already follows that convention.
 - Split a component when it's doing more than one job (e.g. data-fetching + layout + interaction), not based on a fixed nesting-depth count. Use judgment over a hard numeric ceiling.
+- **DO NOT** add any comment inside component function. Any comment outside is fine.
 
 ### Ref Handling
 

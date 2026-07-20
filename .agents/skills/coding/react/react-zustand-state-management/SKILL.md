@@ -182,3 +182,4 @@ export const useTodoCount = () =>
 - If the codebase already uses a particular middleware or store pattern, adapt to that convention instead of introducing a new one.
 - If persistence or hydration is involved, explicitly consider SSR safety and data serialization.
 - If a change would make the store too large or too coupled, refactor into a separate store or helper module.
+- **DO NOT** add any comment inside function. Any comment outside is fine.
