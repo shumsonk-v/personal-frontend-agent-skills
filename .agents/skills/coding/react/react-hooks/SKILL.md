@@ -13,6 +13,7 @@ Strictly follow this guide when working with React hook implementation. Do not f
 - Make sure the hook is imported in the top import section of the file
 - Enforce zero linting or code formatter warning when importing hook and its usage
 - Make sure `useState` and `useRef` always come with proper type in generic, see below for example
+- **DO NOT** add any comment inside hook function. Any comment outside is fine.
 
 ### States
 - If `useState` has no conditional type with `undefined` (i.e. `<string | undefined>`), always add a default value if no initial value was explicitly specified, see below for example
